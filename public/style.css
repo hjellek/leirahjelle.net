@@ -65,6 +65,8 @@ h3 { font-size: 1.0625rem; }
 .meta { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1.5rem; color: var(--muted); }
 .meta + p { margin-top: 0.35rem; }
 
+.projects { display: grid; gap: 0.75rem; }
+
 dl { display: grid; gap: 0.5rem; max-width: 38rem; }
 dl div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; }
 dt { color: var(--muted); }
